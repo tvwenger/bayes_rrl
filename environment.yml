@@ -1,0 +1,13 @@
+name: bayes_spec
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - ipython
+  - jupyter
+  - ipykernel
+  - ipywidgets
+  - pymc==5.23.0
+  - pip:
+    - bayes_spec
+    - git+https://github.com/tvwenger/arviz.git@plot_pair_reference_labels
